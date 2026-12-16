@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(255, 255, 255);
+    color: #000000;
+    line-height: 1.5;
+}
+
+
+header {
+    background-color: rgb(200, 199, 199);
+    padding: 20px 40px;
+    border-bottom: 1px solid rgb(131, 131, 131);
+}
+
+header h1 {
+    margin: 0;
+    color: #00226c;
+    font-size: 26px;
+}
+
+body > h2,
+body > p,
+body > form,
+body > table,
+body > ul {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1000px;
+}
+
+h2 {
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+form {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+input,
+textarea,
+select {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    padding: 11px 12px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: rgb(194, 194, 194);
+}
+
+
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #00217b;
+}
+
+
+button,
+input[type="submit"] {
+    display: inline-block;
+    width: auto;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #32539b;
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #0044ff;
+}
+
+
+a {
+    color: #0f2554;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+table {
+    width: calc(100% - 40px);
+    max-width: 1000px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 13px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ffffff;
+}
+
+th {
+    background-color: #ffffff;
+    font-weight: 600;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    text-align: center;
+    color: #5b5b5b;
+    font-size: 14px;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid #ffffff;
+}
+
